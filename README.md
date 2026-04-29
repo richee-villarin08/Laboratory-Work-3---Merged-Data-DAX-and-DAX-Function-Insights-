@@ -1,7 +1,7 @@
-##Submitted By:
+#Submitted By:
 Richee G. Villarin
 
-##Laboratory Title:
+#Laboratory Title:
 Laboratory-Work-3---Merged-Data-DAX-and-DAX-Function-Insights-
 
 PDF Documentation
